@@ -1,10 +1,10 @@
 class Rectangle:
     def __init__(self, l, b):
-        self.l = l
-        self.b = b
+        self.__l = l
+        self.__b = b
 
     def area(self):
-        return self.l * self.b
+        return self.__l * self.__b
 
     def __lt__(self, other):
         return self.area() < other.area()
